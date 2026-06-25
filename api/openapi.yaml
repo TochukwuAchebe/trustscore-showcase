@@ -1,0 +1,35 @@
+openapi: 3.1.0
+info:
+  title: TrustScore Showcase API
+  version: 0.1.0
+paths:
+  /applications:
+    post:
+      summary: Submit mock application for scoring
+      responses:
+        "201":
+          description: Application accepted
+  /applications/{applicationId}/score:
+    get:
+      summary: Get score and decision
+      parameters:
+        - name: applicationId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Score result
+  /applications/{applicationId}/audit:
+    get:
+      summary: Get decision audit record
+      parameters:
+        - name: applicationId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Audit record

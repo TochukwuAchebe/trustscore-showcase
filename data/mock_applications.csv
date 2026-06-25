@@ -1,0 +1,5 @@
+application_id,consent_given,repayment_score,income_stability,obligation_ratio,account_consistency,application_completeness
+app_001,true,82,76,0.28,88,100
+app_002,true,61,58,0.44,62,92
+app_003,true,48,51,0.63,55,83
+app_004,false,90,80,0.22,91,100
