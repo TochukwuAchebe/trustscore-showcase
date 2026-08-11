@@ -2,9 +2,15 @@
 
 Status: public sanitized showcase.
 
+Last updated: 11 August 2026.
+
 > Public sanitized showcase version based on real product experience.
 
 TrustScore is presented as an ML-assisted credit decisioning reference architecture. It demonstrates alternative data, bureau data, behavioural indicators, consent, explainability, auditability, compliance, and decision rules using fictional data only.
+
+## Latest Related Evidence
+
+The latest BuildAI evaluation work reinforces the same trust pattern used here: record provenance, make quality evidence visible, preserve human review for consequential actions, and do not convert missing data into a success claim. This repository remains a fictional reference architecture.
 
 ## What This Shows
 
